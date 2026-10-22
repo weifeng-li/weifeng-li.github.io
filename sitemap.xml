@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://weifeng-li.github.io/grants.html</loc>
-    <lastmod>2026-10-01T15:57:51.843Z</lastmod>
-  </url>
-  <url>
-    <loc>https://weifeng-li.github.io/publications.html</loc>
-    <lastmod>2026-10-01T15:57:51.844Z</lastmod>
-  </url>
-  <url>
     <loc>https://weifeng-li.github.io/index.html</loc>
-    <lastmod>2026-10-01T15:57:51.843Z</lastmod>
-  </url>
-  <url>
-    <loc>https://weifeng-li.github.io/teaching.html</loc>
-    <lastmod>2026-10-01T15:57:51.845Z</lastmod>
-  </url>
-  <url>
-    <loc>https://weifeng-li.github.io/vita.html</loc>
-    <lastmod>2026-10-01T15:57:51.845Z</lastmod>
+    <lastmod>2026-10-22T17:29:32.428Z</lastmod>
   </url>
   <url>
     <loc>https://weifeng-li.github.io/service.html</loc>
-    <lastmod>2026-10-01T15:57:51.844Z</lastmod>
+    <lastmod>2026-10-22T17:29:32.429Z</lastmod>
+  </url>
+  <url>
+    <loc>https://weifeng-li.github.io/teaching.html</loc>
+    <lastmod>2026-10-22T17:29:32.429Z</lastmod>
+  </url>
+  <url>
+    <loc>https://weifeng-li.github.io/grants.html</loc>
+    <lastmod>2026-10-22T17:29:32.428Z</lastmod>
+  </url>
+  <url>
+    <loc>https://weifeng-li.github.io/vita.html</loc>
+    <lastmod>2026-10-22T17:29:32.429Z</lastmod>
+  </url>
+  <url>
+    <loc>https://weifeng-li.github.io/publications.html</loc>
+    <lastmod>2026-10-22T17:29:32.429Z</lastmod>
   </url>
 </urlset>
