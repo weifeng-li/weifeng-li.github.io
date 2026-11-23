@@ -1,32 +1,32 @@
 [
   {
-    "objectID": "grants.html",
-    "href": "grants.html",
-    "title": "Grants and Awards",
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
     "section": "",
-    "text": "SaTC: CORE: Small: Cybersecurity Big Data Research for Hacker Communities: A Topic and Language Modeling Approach. Co-Principal Investigator (Co-PI), with Hsinchun Chen (PI). National Science Foundation, SaTC. $510,624. October 2019 – September 2024.",
+    "text": "MIST 5450: Generative Artificial Intelligence (Undergraduate) — Fall 2025 - present\nMIST 9777: Big Data Research (Doctoral) — Fall 2018 - present\nMIST 7600: Data Management and Analytics (Master’s) — Spring 2018, Fall 2021\nMIST 5775/7775: Cyber Threat Intelligence (Undergraduate/Master’s) — Fall 2017 - Spring 2025",
     "crumbs": [
-      "Grants and Awards"
+      "Teaching"
     ]
   },
   {
-    "objectID": "grants.html#grants",
-    "href": "grants.html#grants",
-    "title": "Grants and Awards",
+    "objectID": "teaching.html#university-of-georgia",
+    "href": "teaching.html#university-of-georgia",
+    "title": "Teaching",
     "section": "",
-    "text": "SaTC: CORE: Small: Cybersecurity Big Data Research for Hacker Communities: A Topic and Language Modeling Approach. Co-Principal Investigator (Co-PI), with Hsinchun Chen (PI). National Science Foundation, SaTC. $510,624. October 2019 – September 2024.",
+    "text": "MIST 5450: Generative Artificial Intelligence (Undergraduate) — Fall 2025 - present\nMIST 9777: Big Data Research (Doctoral) — Fall 2018 - present\nMIST 7600: Data Management and Analytics (Master’s) — Spring 2018, Fall 2021\nMIST 5775/7775: Cyber Threat Intelligence (Undergraduate/Master’s) — Fall 2017 - Spring 2025",
     "crumbs": [
-      "Grants and Awards"
+      "Teaching"
     ]
   },
   {
-    "objectID": "grants.html#awards-and-honors",
-    "href": "grants.html#awards-and-honors",
-    "title": "Grants and Awards",
-    "section": "Awards and Honors",
-    "text": "Awards and Honors\n\nAwardee, Terry-Sanford Award, 2022, 2023-2024, 2025-2026\nAwardee, UGA Teaching Enhancement and Innovation Funds, 2025\nBest paper, IEEE Conference on Intelligence and Security Informatics (ISI), 2021\nAwardee, Paul S. and Shirley Goodman Award, 2016\nSelected participant, International Conference on Information Systems (ICIS) Doctoral Consortium, 2016\nSelected participant, Americas Conference on Information Systems (AMCIS) Doctoral Consortium, 2016\nSelected participant, IEEE Conference on Intelligence and Security Informatics (ISI) Doctoral Consortium, 2016\nBest paper runner-up, IEEE Conference on Intelligence and Security Informatics (ISI), 2015",
+    "objectID": "teaching.html#university-of-arizona",
+    "href": "teaching.html#university-of-arizona",
+    "title": "Teaching",
+    "section": "University of Arizona",
+    "text": "University of Arizona\n\nMIS 373: Basic Operations Management (Undergraduate) — Summer 2014, Summer 2015",
     "crumbs": [
-      "Grants and Awards"
+      "Teaching"
     ]
   },
   {
@@ -90,46 +90,6 @@
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Weifeng Li",
-    "section": "",
-    "text": "Associate Professor\nDepartment of Management Information Systems\nUniversity of Georgia\nAffiliated Faculty, Institute for Artificial Intelligence\nAffiliated Faculty, Institute for Cybersecurity and Privacy\nAffiliated Faculty, Georgia Informatics Institute\nC422 Benson Hall\n630 S. Lumpkin St.\nAthens, GA 30602 USA\nEmail: weifeng [dot] li [at] uga [dot] edu\nGoogle Scholar · ORCID · dblp",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "MIST 5450: Generative Artificial Intelligence (Undergraduate) — Fall 2025 - present\nMIST 9777: Big Data Research (Doctoral) — Fall 2018 - present\nMIST 7600: Data Management and Analytics (Master’s) — Spring 2018, Fall 2021\nMIST 5775/7775: Cyber Threat Intelligence (Undergraduate/Master’s) — Fall 2017 - Spring 2025",
-    "crumbs": [
-      "Teaching"
-    ]
-  },
-  {
-    "objectID": "teaching.html#university-of-georgia",
-    "href": "teaching.html#university-of-georgia",
-    "title": "Teaching",
-    "section": "",
-    "text": "MIST 5450: Generative Artificial Intelligence (Undergraduate) — Fall 2025 - present\nMIST 9777: Big Data Research (Doctoral) — Fall 2018 - present\nMIST 7600: Data Management and Analytics (Master’s) — Spring 2018, Fall 2021\nMIST 5775/7775: Cyber Threat Intelligence (Undergraduate/Master’s) — Fall 2017 - Spring 2025",
-    "crumbs": [
-      "Teaching"
-    ]
-  },
-  {
-    "objectID": "teaching.html#university-of-arizona",
-    "href": "teaching.html#university-of-arizona",
-    "title": "Teaching",
-    "section": "University of Arizona",
-    "text": "University of Arizona\n\nMIS 373: Basic Operations Management (Undergraduate) — Summer 2014, Summer 2015",
-    "crumbs": [
-      "Teaching"
-    ]
-  },
-  {
     "objectID": "vita.html",
     "href": "vita.html",
     "title": "Vita",
@@ -157,6 +117,36 @@
     "text": "Education\n\nPh.D., Management Information Systems, University of Arizona, 2017\n\nMinor in Statistics\nMinor in Computational Linguistics\nDissertation: Towards Secure and Trustworthy Cyberspace: Social Media Analytics on Hacker Communities\nAdvisor: Hsinchun Chen\n\nB.S., Management Information Systems, Shanghai Jiao Tong University, 2012 (summa cum laude)",
     "crumbs": [
       "Vita"
+    ]
+  },
+  {
+    "objectID": "grants.html",
+    "href": "grants.html",
+    "title": "Grants and Awards",
+    "section": "",
+    "text": "SaTC: CORE: Small: Cybersecurity Big Data Research for Hacker Communities: A Topic and Language Modeling Approach. Co-Principal Investigator (Co-PI), with Hsinchun Chen (PI). National Science Foundation, SaTC. $510,624. October 2019 – September 2024.",
+    "crumbs": [
+      "Grants and Awards"
+    ]
+  },
+  {
+    "objectID": "grants.html#grants",
+    "href": "grants.html#grants",
+    "title": "Grants and Awards",
+    "section": "",
+    "text": "SaTC: CORE: Small: Cybersecurity Big Data Research for Hacker Communities: A Topic and Language Modeling Approach. Co-Principal Investigator (Co-PI), with Hsinchun Chen (PI). National Science Foundation, SaTC. $510,624. October 2019 – September 2024.",
+    "crumbs": [
+      "Grants and Awards"
+    ]
+  },
+  {
+    "objectID": "grants.html#awards-and-honors",
+    "href": "grants.html#awards-and-honors",
+    "title": "Grants and Awards",
+    "section": "Awards and Honors",
+    "text": "Awards and Honors\n\nAwardee, Terry-Sanford Award, 2022, 2023-2024, 2025-2026\nAwardee, UGA Teaching Enhancement and Innovation Funds, 2025\nBest paper, IEEE Conference on Intelligence and Security Informatics (ISI), 2021\nAwardee, Paul S. and Shirley Goodman Award, 2016\nSelected participant, International Conference on Information Systems (ICIS) Doctoral Consortium, 2016\nSelected participant, Americas Conference on Information Systems (AMCIS) Doctoral Consortium, 2016\nSelected participant, IEEE Conference on Intelligence and Security Informatics (ISI) Doctoral Consortium, 2016\nBest paper runner-up, IEEE Conference on Intelligence and Security Informatics (ISI), 2015",
+    "crumbs": [
+      "Grants and Awards"
     ]
   },
   {
@@ -227,6 +217,16 @@
     "text": "Panel Reviewer (Grant)\nNational Science Foundation (NSF)",
     "crumbs": [
       "Service"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Weifeng Li",
+    "section": "",
+    "text": "Associate Professor\nDepartment of Management Information Systems\nUniversity of Georgia\nAffiliated Faculty, Institute for Artificial Intelligence\nAffiliated Faculty, Institute for Cybersecurity and Privacy\nAffiliated Faculty, Georgia Informatics Institute\nC422 Benson Hall\n630 S. Lumpkin St.\nAthens, GA 30602 USA\nEmail: weifeng [dot] li [at] uga [dot] edu\nGoogle Scholar · ORCID · dblp",
+    "crumbs": [
+      "Home"
     ]
   }
 ]
